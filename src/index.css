@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 🔥 Force-remove browser button styles */
+button {
+  background-color: transparent !important;
+  border: none !important;
+  color: white !important;
+}
+
+button:focus,
+button:focus-visible {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+button:active {
+  color: white !important;
+}
+.player {
+    height: 112px;
+}
+
+body {
+  font-size: 1.3rem; /* Adjust for larger text */
+}
